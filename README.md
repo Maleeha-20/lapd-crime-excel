@@ -1,14 +1,15 @@
 LAPD Crime Statistics Dashboard (Excel)
-This project analyzes LAPD crime data from 2020 to 2023 using Microsoft Excel, Power Query and Power Pivot.  
+This project analyzes LAPD crime data from 2020 to 2023 using Microsoft Excel, Power Query and Power Pivot.
+
 The goal is to identify crime trends, weapon usage patterns, area-wise crime distribution, and victim demographics through an automated and insight-driven dashboard.
 
 The dashboard is built to auto-update when new yearly data files are added to the data folder.
 
 TOOLS & TECHNOLOGIES
-  Microsoft Excel
-  Power Query 
-  Power Pivot 
-  Pivot Tables & Pivot Charts
+  -Microsoft Excel
+  -Power Query 
+  -Power Pivot 
+  -Pivot Tables & Pivot Charts
 
 
 Data Cleaning & Transformation (Power Query)
@@ -16,10 +17,10 @@ Data Cleaning & Transformation (Power Query)
 Power Query was used extensively to clean, transform, and prepare the raw LAPD crime data for analysis before loading it into the Power Pivot Data Model.
 
 Key Data Cleaning Steps
-  Converted date fields such as Date Reported and Date Occurred from text format to proper date data types
-  Handled inconsistent date formats across yearly files to ensure uniform time-series analysis
-  Removed unnecessary and irrelevant columns to optimize model performance
-  Renamed columns for clarity and consistency across datasets
+  -Converted date fields such as Date Reported and Date Occurred from text format to proper date data types
+  -Handled inconsistent date formats across yearly files to ensure uniform time-series analysis
+  -Removed unnecessary and irrelevant columns to optimize model performance
+  -Renamed columns for clarity and consistency across datasets
 
 
  Created a derived Age Groupcolumn based on victim age:
