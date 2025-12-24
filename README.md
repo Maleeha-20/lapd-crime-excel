@@ -36,9 +36,9 @@ Key Data Cleaning Steps
 
 
  DASHBOARD FEATURES
-  Total crimes reported KPI
-  Monthly crime trend analysis
-  Most frequently reported weapon types
-  Area-wise crime distribution
-  Victim analysis by gender and age group
-  Written insight section summarizing key findings
+ - Total crimes reported KPI
+ -Monthly crime trend analysis
+ -Most frequently reported weapon types
+ - Area-wise crime distribution
+ - Victim analysis by gender and age group
+ - Written insight section summarizing key findings
